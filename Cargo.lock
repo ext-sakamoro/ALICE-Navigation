@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "alice-det-math"
 version = "0.6.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#95934099bfe6aa31296633ac35b023ed74878791"
+source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#ae6dd20d6d037168d245c602fed295f90abb016e"
 
 [[package]]
 name = "alice-navigation"
@@ -18,7 +18,7 @@ dependencies = [
 [[package]]
 name = "alice-physics"
 version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#492ed114018ea151f9d9d58964a1b5f406db1d7a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#3d87d7d364d682f6901c4da9ccb0501cdb89481e"
 dependencies = [
  "alice-physics-core",
 ]
@@ -26,7 +26,7 @@ dependencies = [
 [[package]]
 name = "alice-physics-core"
 version = "4.0.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#492ed114018ea151f9d9d58964a1b5f406db1d7a"
+source = "git+https://github.com/ext-sakamoro/ALICE-Physics?branch=main#3d87d7d364d682f6901c4da9ccb0501cdb89481e"
 dependencies = [
  "alice-det-math",
  "sha2",
