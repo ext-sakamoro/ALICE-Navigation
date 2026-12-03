@@ -21,7 +21,7 @@ sdf-field = ["dep:alice-physics"]
 alice-det-math = { git = "https://github.com/ext-sakamoro/ALICE-DetMath", branch = "main", version = "0.6" }
 # The same source alice-sdf uses (branch main): alice-physics from another source is a
 # different crate, and alice-sdf's `SdfField` impls would not satisfy this one.
-alice-physics = { git = "https://github.com/ext-sakamoro/ALICE-Physics", branch = "main", version = "4", default-features = false, features = ["std"], optional = true }
+alice-physics = { git = "https://github.com/ext-sakamoro/ALICE-Physics", branch = "main", version = ">=4, <6", default-features = false, features = ["std"], optional = true }
 
 [[example]]
 name = "sdf_reach"

@@ -6,6 +6,7 @@
 ## [Unreleased]
 
 ### Changed
+- 依存: alice-physics の要求を `">=4, <6"` の範囲にする (lock は動かさない、build される版は変わらない) 4 と 5 の違いはこの crate が使わない型だけで、範囲にすると同じ git の取得元を使う他の crate と要求が食い違わない
 - CI: 公開文の検査 (`scripts/public_text.sh` / `.github/workflows/public-text.yml` / `scripts/test_public_text.py`) を ALICE-Audit の版にそろえ、検査器の pin を ALICE-Law a5824065 に上げた 枝の最初の push はその push が新しく公開する commit だけを読む
 
 - 依存 `alice-det-math` を rev 固定 (0.5.2) から `branch = "main"` + `version = "0.6"` に、`alice-physics` (feature `sdf-field`) を rev 固定から `branch = "main"` + `version = "4"` に (alice-sdf と同じ出所で、link する det-math は 1 つ) velocity の候補の hash (`tests/determinism_oracle.rs` の golden) は不変
